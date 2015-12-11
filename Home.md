@@ -1,0 +1,9 @@
+This app is designed to be a tool to help in planning meals throughout the week. It has a rudimentary weekly calendar interface, as so: ![](https://github.com/jcasp425/meal-planner-app/blob/master/MealPlannerApp-1.png)
+Unfortunately, as of now, it is only just a view of what it would look like. Due to being behind in some other classes, I wasn't able to get much more of the application working.
+
+Upon clicking on "Add New Food", a pop-up appears, allowing you to input food information, such as a name and macronutrient profiles. ![](https://github.com/jcasp425/meal-planner-app/blob/master/MealPlannerApp-2.png)
+In a complete app, this would be added to a list in the meal on the calendar (where "Food items here" is). You could then be able to click on each item in said list and view information about that food. There would be an option to delete it if need be. Each meal would be able to give details about its total macronutrient profile based on the foods within it. You could also be able to edit the number of meals in a given day, adding a variable number of meals for each day. Finally, a grocery list should be at the bottom of the page, collecting all of the foods you would need in order to eat as you planned.
+
+There is no database schema, because there is no database. I need to implement one to move forward with much of the data manipulation.
+
+I've mentioned a few parts of future implementation I would like to do. I would prefer to a have a more "Google Calendar-esque" calendar interface, but I can work with the one I have and implement the features mentioned previously. It would be nice if this app could also email you your grocery list. This would require you to have a profile, so a login is necessary as well.
